@@ -19,6 +19,10 @@ from credentials import (
 # Snowflake Connection
 # =========================
 
+# =========================
+# Snowflake Connection
+# =========================
+
 def connect_snowflake():
     """Connect to Snowflake using an unencrypted private key file."""
 
